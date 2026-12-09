@@ -1,0 +1,9 @@
+feedparser
+requests
+anthropic
+Pillow
+tzdata
+imageio-ffmpeg
+yt-dlp[default,curl-cffi]
+edge-tts
+fonttools
